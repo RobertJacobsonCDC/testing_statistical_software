@@ -1,0 +1,59 @@
+@inproceedings{arcuri2011practical,
+  abstract  = {Randomized algorithms have been used to successfully address many different types of software engineering problems. This type of algorithms employ a degree of randomness as part of their logic. Randomized algorithms are useful for difficult problems where a precise solution cannot be derived in a deterministic way within reasonable time. However, randomized algorithms produce different results on every run when applied to the same problem instance. It is hence important to assess the effectiveness of randomized algorithms by collecting data from a large enough number of runs. The use of rigorous statistical tests is then essential to provide support to the conclusions derived by analyzing such data. In this paper, we provide a systematic review of the use of randomized algorithms in selected software engineering venues in 2009. Its goal is not to perform a complete survey but to get a representative snapshot of current practice in software engineering research. We show that randomized algorithms are used in a significant percentage of papers but that, in most cases, randomness is not properly accounted for.This casts doubts on the validity of most empirical results assessing randomized algorithms. There are numerous statistical tests, based on different assumptions, and it is not always clear when and how to use these tests. We hence provide practical guidelines to support empirical research on randomized algorithms in software engineering},
+  address   = {New York, NY, USA},
+  author    = {Arcuri, Andrea and Briand, Lionel},
+  booktitle = {Proceedings of the 33rd International Conference on Software Engineering},
+  doi       = {10.1145/1985793.1985795},
+  isbn      = {9781450304450},
+  keywords  = {systematic review, survey, statistical difference, parametric test, non-parametric test, effect size, confidence interval, bonferroni adjustment},
+  location  = {Waikiki, Honolulu, HI, USA},
+  numpages  = {10},
+  pages     = {1--10},
+  publisher = {Association for Computing Machinery},
+  series    = {ICSE '11},
+  title     = {A practical guide for using statistical tests to assess randomized algorithms in software engineering},
+  url       = {https://web-backend.simula.no/sites/default/files/publications/Simula.approve.64.pdf},
+  year      = {2011}
+}
+
+@inproceedings{christensen2025probtest,
+  abstract      = {Testing probabilistic programs is non-trivial due to their stochastic nature. Given an input, the program may produce different outcomes depending on the underlying stochastic choices in the program. This means testing the expected outcomes of probabilistic programs requires repeated test executions unlike deterministic programs where a single execution may suffice for each test input. This raises the following question: how many times should we run a probabilistic program to effectively test it? This work proposes a novel black-box unit testing method, ProbTest, for testing the outcomes of probabilistic programs. Our method is founded on the theory surrounding a well-known combinatorial problem, the coupon collector's problem. Using this method, developers can write unit tests as usual without extra effort while the number of required test executions is determined automatically with statistical guarantees for the results. We implement ProbTest as a plug-in for PyTest, a well-known unit testing tool for python programs. Using this plug-in, developers can write unit tests similar to any other Python program and the necessary test executions are handled automatically. We evaluate the method on case studies from the Gymnasium reinforcement learning library and a randomized data structure.},
+  address       = {Cham},
+  archiveprefix = {arXiv},
+  author        = {Christensen, Katrine
+                   and Varshosaz, Mahsa
+                   and Pardo, Ra{\'u}l},
+  booktitle     = {Software Engineering and Formal Methods},
+  editor        = {Bianculli, Domenico
+                   and G{\'o}mez-Mart{\'i}nez, Elena},
+  eprint        = {2509.02012},
+  isbn          = {978-3-032-10444-1},
+  note          = {Pre-print of paper to appear in the proceedings of the 23rd edition of the International Conference on Software Engineering and Formal Methods (SEFM'25).},
+  pages         = {91--109},
+  primaryclass  = {cs.SE},
+  publisher     = {Springer Nature Switzerland},
+  title         = {ProbTest: Unit Testing for Probabilistic Programs},
+  url           = {https://arxiv.org/abs/2509.02012},
+  year          = {2026}
+}
+
+@book{knuth1997seminumerical,
+  address   = {USA},
+  author    = {Knuth, Donald E.},
+  doi       = {10.5555/270146},
+  isbn      = {0201896842},
+  publisher = {Addison-Wesley Longman Publishing Co., Inc.},
+  title     = {The art of computer programming, volume 2 (3rd ed.): seminumerical algorithms},
+  year      = {1997}
+}
+
+@online{Pacula2011UnitTestingStatisticalSoftware,
+  author  = {Pacula, Maciej},
+  day     = {17},
+  month   = feb,
+  note    = {Blog post},
+  title   = {Unit-Testing Statistical Software},
+  url     = {https://blog.mpacula.com/2011/02/17/unit-testing-statistical-software/},
+  urldate = {2025-12-15},
+  year    = {2011}
+}
